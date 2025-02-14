@@ -1,5 +1,5 @@
 # wmadcc
-my first change!
+Practice the git and github from vscode
 
 ## Project setup
 ```
