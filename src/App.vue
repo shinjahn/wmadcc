@@ -1,9 +1,9 @@
 <template>
   <div class="nav-buttons">
     <nav>
-      <router-link to="/">Home</router-link> |
+      <router-link to="/">Home</router-link> 
       <router-link to="/value">Value</router-link>
-      <router-link to="/service"> Service</router-link>
+      <router-link to="/service"> Services</router-link>
       <router-link to="/contact"> Contact</router-link>      
     </nav>
   </div>
@@ -41,13 +41,13 @@ nav a.router-link-exact-active {
 }
 
 .nav-buttons {
-    background-size: cover; 
+    background-size: cover;
+    background-color: rgb(238, 238, 238);
     background-position: center; 
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-bottom: 10px;
     border-style: solid;
-    border-color: blue;
+    border-color: gray;
 }
 </style>

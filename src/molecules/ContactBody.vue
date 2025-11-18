@@ -1,11 +1,11 @@
 <template>
     <div class="contact-body-top">  
-        <p>THE WASHINGTON-MCLAUGHLIN ADULT DAY CARE CENTER was establilshed to help senior citizens in the community by providing quality and loving care. Let us take care of you or your loved one.</p>
+        <p>WMADCC was establilshed to help senior citizens in the community by providing quality and loving care. Let us take care of you or your loved one.</p>
     </div>
    
     <div class="contact-body-center">  
       <div class="center-line-1">
-        <p>Opened Monday - Saturday, 8:00 a.m. - 2:00 p.m.</p>
+        <p>Opened Monday - Saturday, 7:00 a.m. - 1:00 p.m.</p>
       </div>
 
       <div class="center-line-2">
@@ -73,137 +73,173 @@
         </div>
     </div>   
 
-  </template>
+</template>
     
-    <script>
-    export default {
-      name: 'ContactBody'
-    }
-  
-    </script>
+<script>
+  export default {
+    name: 'ContactBody'
+  }  
+</script>
 
     
-  <style scoped>
+<style scoped>
+
+/* for desktop */
+@media (min-width:701px) {
 
   .contact-body-top {
     text-align: left;
-    font-size: 20px;
+    font-size: 1.4rem;
     font-weight: bold;
-    line-height: 20px;
+    line-height: 1.7rem;
     justify-content: top left;
-    margin-bottom: 30px;
-    margin-left: 50px;
-    margin-right: 50px;
+    margin-top: 2vw;
+    margin-bottom: 2vw;
+    margin-left: 4vw;
+    margin-right: 2vw;
   }
 
   .contact-body-center {
-    font-size: 20px;
-    line-height: 20px;
-    justify-content: center;   
+    text-align: center;
+    font-size: 1.5rem;
+    line-height: 1vh;  
   }
 
-.center-line-1{
+  .center-line-1 {
     text-align: center;
     color: rgb(0, 128, 11);
-    line-height: 5px;
-}
-.center-line-2{
+
+  }
+
+  .center-line-2 {
     text-align: center;
     color: rgb(255, 51, 0);
-    line-height: 5px;
-}
-.center-line-3{
+  }
+
+  .center-line-3 {
     text-align: center;
     color: rgba(0, 89, 255, 0.733);
-    line-height: 5px;
-}
-.center-line-4{
+  }
+
+  .center-line-4 {
     text-align: center;
     color: orangered;
-    line-height: 5px;
-}
-.center-line-5{
+  }
+
+  .center-line-5 {
     text-align: center;
     color: rgba(165, 42, 42, 0.815);
-    line-height: 5px;
-} 
-.center-line-6{
+  }
+
+  .center-line-6 {
     text-align: center;
     color: rgb(0, 128, 11);
-    line-height: 5px;
-}
-.center-line-7{
+  }
+
+  .center-line-7 {
     text-align: center;
     color: purple;
-    line-height: 5px;
-}
-.center-line-8{
+  }
+
+  .center-line-8 {
     text-align: center;
     color: orange;
-    line-height: 5px;
-}
-.center-line-9{
+  }
+
+  .center-line-9 {
     text-align: center;
     color: rgba(165, 42, 42, 0.815);
-    line-height: 5px;
-}
-.center-line-10{
+  }
+
+  .center-line-10 {
     text-align: center;
     color: rgba(0, 89, 255, 0.733);
-    line-height: 5px;
-}
-.center-line-11{
+  }
+
+  .center-line-11 {
     text-align: center;
     color: orangered;
-    line-height: 5px;
-}
+  }
 
-.contact-body-low{
-    font-size: 20px;
-    line-height: 20px;
-    padding: 5px;
-    justify-content: left;
-    margin-top: 2px;
-}
-.low-line-1{
+  .contact-body-low{
+    text-align: left;
+    font-size: 1.3rem;
+    line-height: 1rem;
+    margin-top: 4vw;
+    margin-left: 4vw;
+  }
+
+  .low-line-1 {
     text-align: left;
     font-weight: bold;
-    line-height: 5px;
-    margin-left: 50px;
-    margin-right: 50px;
-}
-.low-line-2{
+  }
+
+  .low-line-2 {
     text-align: left;
     font-weight: bold;
     color: blue;
-    line-height: 5px;
-    margin-left: 50px;
-    margin-right: 50px;
-}
 
-.contact-body-person{
-    font-size: 30px;
-    font-weight: bold;
-    line-height: 30px;
+  }
+
+  .contact-body-person {
     justify-content: center;
-    padding: 5px;
-    margin-top: 2px;
+    font-size: 1.7rem;
+    font-weight: bold;
+    line-height: 1.4rem;
+    margin-top: 3rem;
+  }
+
+  .person-line-1, .person-line-2, .person-line-3, .person-line-4 {
+    text-align: center;
+  }
 }
 
-.person-line-1{
+/* for Phone */
+@media (max-width:700px) {
+
+  .contact-body-top {
+    text-align: left;
+    font-size: 1.1rem;
+    font-weight: bold;
+    line-height: 1.2rem;
+    justify-content: top left;
+    margin-top: 2rem;
+  }
+
+  .center-line-1, .center-line-2, .center-line-3, .center-line-4, .center-line-5, .center-line-6, .center-line-7, .center-line-8, .center-line-9, .center-line-10, .center-line-11 {
     text-align: center;
-    color: blue;
+    color: darkblue;
+    font-size: 1.3rem;
+    line-height: 1rem;
+  }
+
+  .low-line-1 {
+    text-align: left;
+    font-size: 1.2rem;
+    font-weight: bold;
+    line-height: 1rem;
+    margin-top: 2rem;
+  }
+
+  .low-line-2 {
+    text-align: left;
+    font-size: 1.2rem;
+    font-weight: bold;
+    line-height: 1rem;
+    margin-top: -0.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .person-line-1, .person-line-2, .person-line-3, .person-line-4 {
+    text-align: center;
+    color: blue; 
+    font-size: 1.5rem;
+    font-weight: bold;
+    line-height: 1rem;
+    margin-top: 0.5rem; 
+  }
+
 }
-.person-line-2{
-    text-align: center;
-    line-height: 10px;
-}
-.person-line-3{
-    text-align: center;
-    line-height: 10px;
-}
-.person-line-4{
-    text-align: center;
-    line-height: 10px;
-}    
+
+
 </style>
