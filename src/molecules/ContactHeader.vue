@@ -6,7 +6,7 @@
       </div>
       <h3>6501 Poplar Avenue</h3>
       <h3>Tacoma Park, Maryland</h3>
-      <h3>(301) 892-2717</h3>
+      <h3>(667) 200-6325</h3>
     </div>
   </template>
   
@@ -17,20 +17,39 @@
   </script>
   
   <style scoped>
-  
+
+/* for desktop */
+@media (min-width:701px) {
+
   .contact-header {
-    justify-content: center;
+    text-align: center;
     color: blue;
-    width: 400px;
-    font-size: 23px;
-    line-height: 10px;
-    height: 200px;
-    margin-left: 300px;
-    margin-top: 45px;
+    font-size: 1.4rem;
+    line-height: 0.7rem;
+    height: auto;
+    margin-top: 3vw;
+    margin-bottom: 3vw;
   }
 
   .contact-header-redline {
-    justify-content: center;
+    text-align: center;
     color: red;
   }
+}
+
+
+/* for Phone */
+@media (max-width:700px) {
+
+  .contact-header {
+    text-align: center;
+    width: 100vw;
+    height: auto;
+    color: blue;
+    font-size: 1rem;
+    line-height: 0.5rem;
+  }
+
+}
+
   </style>
